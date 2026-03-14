@@ -1,0 +1,350 @@
+
+.section6Container{
+    padding: 100px;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: #E1E3E8;
+}
+
+.section6DetailContainer{
+    /* height: 400px; */
+    max-width: 1240px;
+    border-radius: 20px;
+    border-width: 1.25px;
+    border-style: solid;
+    border-color: #CFD1D4;
+    padding: 32px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 16px 32px -12px #585C5F1A;
+    margin-top: 50px;
+}
+
+.section6InfoContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.section6wrapper{
+   max-width: 560px;
+   width: 100%;
+}
+
+.section6SubHeading{
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 160%;
+    letter-spacing: -0.6%;
+    color: #0D0D0D;
+    margin: 0;
+}
+
+.section6SubDescription{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    letter-spacing: -0.6%;
+    padding-right: 50px;
+    color: #4D545CCC;
+    margin: 2px 0;
+}
+
+.section6Img{
+    max-width: 560px;
+    width: 100%;
+    height: 315px;
+    border-radius: 16px;
+}
+
+.section6listWrappper{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.section6ListImg{
+    height: 13px;
+    width: 13px;
+}
+
+.section6text{
+    font-family: "Inter";
+    margin: 0;
+    margin-left: 6px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.6%;
+}
+
+.section6HeaderListContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+}
+
+.section6HeaderListContainer::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1.25px;
+    background:  #CFD1D4;
+    transform: translateY(-50%);
+    z-index: 0;
+}
+
+.section6HeaderItem{
+    font-family: "Inter";
+    padding-top:8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    box-shadow: 0px 1px 2px 0px #0000000D;
+    align-content: center;
+    text-align: center;
+    border-radius: 50px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #CFD1D4;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: -0.6%;
+    background-color: white;
+    z-index: 10;
+}
+
+
+.activesection6HeaderItem{
+    background: #2B3990;
+    cursor: pointer;
+    color: white;
+}
+
+.section6NavBtnWrapper{
+    display: none;
+}
+.section6StepBtn{
+    display: none;
+}
+
+@media (max-width: 1200px) {
+.section6Container{
+    padding: 80px;
+}
+.section6StepBtn{
+    display: none;
+}
+.section6wrapper{
+    max-width: 460px;
+    width: 100%;
+}
+.section6Img{
+    max-width: 460px;
+    width: 100%;
+    height: 258px;
+}
+.section6SubDescription{
+    padding-right: 0px;
+    margin: 5px 0px;
+}
+.section6StepBtn{
+    display: none;
+}
+}
+
+
+@media (max-width: 1080px) {
+.section6Container{
+    padding: 80px 60px;
+}
+.section6StepBtn{
+    display: none;
+}
+.section6wrapper{
+    max-width: 420px;
+    width: 100%;
+}
+.section6Img{
+    max-width: 420px;
+    width: 100%;
+    height: 236px;
+}
+.section6SubDescription{
+    padding-right: 0px;
+}
+}
+
+@media (max-width: 800px) {
+.section6Container{
+    padding: 80px 48px;
+}
+
+.section6HeaderListContainer{
+    display: none;
+}
+
+
+
+.section6InfoContainer{
+    flex-direction: column;
+    margin-top: 0;
+}
+
+.section6wrapper{
+   max-width: 640px;
+   width: 100%;
+}
+.section6SubDescription{
+    padding-right: 0px;
+    font-size: 16px;
+}
+
+.section6Img{
+    max-width: 640px;
+    height: 360px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.section6NavBtnWrapper{
+    display: block;
+}
+
+.section6NavBtnWrapper{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    align-items: center;
+    position: relative;
+}
+
+.section6StepBtn{
+    padding: 8px 20px;
+    width: fit-content;
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.6%;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 32px;
+}
+
+.section11NavBtnPrev{
+    border-radius: 32px;
+    border-width: 1px;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    border-style: solid;
+    border-color: #CFD1D4;
+}
+.section11NavBtnNext{
+    border-radius: 32px;
+    border-width: 1px;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    border-style: solid;
+    border-color: #CFD1D4;
+}
+
+.divider{
+  width: 100%;
+  height: 1px;
+  background: #ccc;
+}
+
+}
+
+@media (max-width: 360px) {
+.section6Container{
+    padding: 48px 16px;
+}
+
+.section6HeaderListContainer{
+    display: none;
+}
+.section6DetailContainer{
+    padding: 16px;
+    /* height: 630px; */
+}
+.section6InfoContainer{
+    flex-direction: column;
+    margin-top: 0;
+}
+
+.section6wrapper{
+    max-width: 296px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.section6SubHeading{
+    font-size: 28px;
+    margin: 0;
+}
+.section6SubDescription{
+    font-size: 14px;
+}
+.section6Img{
+    max-width: 296px;
+    width: 100%;
+    height: 166px;
+    border-radius: 16px;
+    margin-top: 10px;
+}
+.section6NavBtnWrapper{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.section6StepBtn{
+    padding: 8px 20px;
+    width: fit-content;
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.6%;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 32px;
+}
+
+.section11NavBtnPrev{
+    border-radius: 32px;
+    border-width: 1px;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    border-style: solid;
+    border-color: #CFD1D4;
+}
+.section11NavBtnNext{
+    border-radius: 32px;
+    border-width: 1px;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    border-style: solid;
+    border-color: #CFD1D4;
+}
+.divider{
+  width: 100%;
+  height: 1px;
+  background: #ccc;
+}
+}

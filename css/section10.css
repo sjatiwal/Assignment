@@ -1,0 +1,327 @@
+
+.section10Container{
+    padding: 100px;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: #E1E3E8;
+}
+
+.section10ContactConatiner{
+    max-width: 1240px;
+    width: 100%;
+    /* height: 472px; */
+    border-radius: 32px;
+    background-color: #2B3990;
+    box-shadow: 0px 16px 40px -8px #585C5F29;
+    padding: 56px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.section10InfoContainer{
+    max-width: 644px;
+    width: 100%;
+}
+
+.section10HeadingText{
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.section10FormContainer{
+    max-width: 420px;
+    width: 100%;
+    height: 360px;
+    border-radius: 24px;
+    padding:32px;
+    background-color: #F7F8F9;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.section10SubText1{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    letter-spacing: -0.6%;
+    color: #FFFFFFCC;
+}
+
+.section10SubText2{
+    border-top-width: 1.5px;
+    border-top-color: #FFFFFF33;
+    border-top-style: solid;
+    padding-top: 10px;
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: -0.6%;
+    color: #FFFFFFCC;
+}
+
+.section10Span1{
+    font-family: 'Inter';
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.6%;
+}
+
+.section10Span2{
+    font-family: 'Inter';
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.6%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    text-decoration-skip-ink: auto;
+    text-underline-offset: 3px;
+}
+
+.section10ContactFormHeading{
+    font-family: "Inter";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.6%;
+    color: #262A2E;
+    margin: 0;
+}
+
+.section10Input{
+    max-width: 356px;
+    width: 100%;
+    border-radius: 8px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #E1E3E8;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 12px;
+    box-sizing:border-box;
+    margin-top: 10px;
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.6%;
+    color: #959BA4;
+}
+
+.section10ContactWrapper{
+    max-width: 356px;
+    width: 100%;
+    border-radius: 8px;
+    border-width: 1px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+    border-width: 1px;
+    border-color: #E1E3E8;
+    border-style: solid;
+}
+
+.sectino10CodeWrapper{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 63px;
+    padding: 10px;
+    background-color: white;
+    box-sizing: border-box;
+    border-right-width: 1px;
+    border-right-color: #E1E3E8;
+    border-right-style: solid;
+  
+}
+
+.section10CodeText{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.6%;
+    color: #0D0D0D;
+    margin: 0;
+}
+
+.section10Img{
+    height: 16px;
+    width: 16px;
+}
+
+.section10ContactInput{
+    max-width: 293px;
+    width: 100%;
+    border-left-width: 1px;
+    padding: 11px;
+    border-width: 0;
+}
+
+.section10btn{
+    max-width: 356px;
+    width: 100%;
+    border-radius:10px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    font-family: "Inter";
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.6%;
+    text-align: center;
+    background: #262A2E;
+    color: white;
+    margin-top: 16px;
+}
+
+
+@media (max-width: 1200px) {
+.section10Container{
+    padding: 80px;
+}
+
+.section10ContactConatiner{
+    max-width: 1040px;
+    width: 100%;
+    padding: 56px;
+    height: auto;
+    align-items: center;
+}
+.section10InfoContainer{
+    max-width: 444px;
+    width: 100%;
+}
+}
+
+@media (max-width: 1080px) {
+.section10Container{
+    padding: 80px 60px;
+}
+
+.section10ContactConatiner{
+    max-width: 960px;
+    width: 100%;
+    padding: 56px;
+    height: auto;
+    align-items: center;
+}
+.section10InfoContainer{
+    max-width: 364px;
+    width: 100%;
+}
+}
+
+@media (max-width: 800px) {
+.section10Container{
+    padding: 80px 48px;
+}
+.section10ContactConatiner{
+    max-width: 704px;
+    width: 100%;
+    padding: 56px;
+    flex-direction: column;
+    height: auto;
+}
+.section10FormContainer{
+    max-width: 592px;
+    width: 100%;
+    height: 360px;
+    border-radius: 24px;
+    padding:32px;
+    background-color: #F7F8F9;
+    margin: 0;
+    box-sizing: border-box;
+}
+.section10Input{
+    max-width: 528px;
+    width: 100%;
+}
+
+.section10ContactWrapper{
+    max-width: 528px;
+    width: 100%;
+}
+.section10ContactInput{
+    max-width: 465px;
+    width: 100%;
+}
+.section10btn{
+    max-width: 528px;
+    width: 100%;
+}
+
+}
+
+@media (max-width: 360px) {
+.section10Container{
+    padding: 48px 16px;
+}
+
+.section10ContactConatiner{
+    max-width: 328px;
+    width: 100%;
+    height: 848px;
+    padding: 24px;
+    flex-direction: column;
+}
+
+.section10InfoContainer{
+    height: 424px;
+    max-width: 280px;
+    width: 100%;
+}
+
+.section10SubText1{
+    font-size: 16px;
+}
+
+.section10HeadingText{
+    font-size: 36px;
+}
+
+.section10FormContainer{
+  max-width: 280px;
+  width: 100%;
+  height: 336px;
+  padding: 20px;
+}
+
+.section10Input{
+    max-width: 240px;
+    width: 100%;
+}
+
+.section10ContactWrapper{
+    max-width: 240px;
+    width: 100%;
+}
+
+.section10ContactInput{
+   max-width: 177px;
+   width: 100%;
+}
+
+.section10btn{
+    max-width: 240px;
+    width: 100%;
+}
+
+}

@@ -1,0 +1,328 @@
+
+.section8Conatiner{
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: #E1E3E8;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.section8PortfolioContainer{
+    display: flex;
+    flex-direction: row;
+    justify-self: center;
+    max-width: 1240px;
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.section8PortfolioWrapper{
+    max-width: 400px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    border-width: 1.25px;
+    border-style: solid;
+    border-color: #CFD1D4;
+    box-shadow: 0px 2px 4px 0px #1B1C1D0A;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.section8wrapper{
+   min-height: 180px;
+}
+
+.section8Text{
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    color:#0D0D0D;
+    margin: 0;
+}
+
+.section8Description{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.6%;
+    color: #4D545CCC;
+    margin: 0;
+    margin-top: 10px;
+    /* padding-right: 35px; */
+}
+
+
+.section8img{
+    max-width: 350px;
+    width: 100%;
+    height: 175px;
+    border-radius: 16px;
+    margin-top: 10px;
+}
+
+.section8Btn{
+    max-width: 345px;
+    width: 100%;
+    border-radius:12px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #2B39903D;
+    text-align: center;
+    align-content: center;
+    margin-top: 20px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: #2B3990;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.6%;
+}
+
+.section8ContactWrapper{
+    max-width: 1240px;
+    width: 100%;
+    border-radius: 10px;
+    border-width: 1px;
+    border-style: solid;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    opacity: 1;
+    padding: 20px;
+    box-shadow: 0px 2px 4px 0px #1B1C1D0A;
+    border-color: #CFD1D4;
+    background-color: white;
+    margin-top: 50px;
+    justify-self:center;
+}
+
+.section8QuerryHeading{
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    margin: 0;
+}
+
+.section8SpanText{
+    color: #2B3990;
+}
+
+.section8QuerryDescription{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.6%;
+    color: #4D545CCC;
+    margin: 0;
+}
+
+.section8CallBtn{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    border-radius: 10px;
+}
+
+.section8CallImg{
+    height: 20px;
+    width: 20px;
+}
+
+.section8BtnText{
+    margin: 0;
+    margin-left: 10px;
+    font-family: Inter;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.6%;
+}
+
+
+@media (max-width: 1200px) {
+.section8Conatiner{
+ padding: 80px;
+}
+
+ .section8PortfolioContainer{
+    max-width: 1040px;
+    width: 100%;
+    margin-top: 30px;
+ }
+
+.section8PortfolioWrapper{
+    max-width: 330px;
+    width: 100%;
+    height: auto;
+}
+
+.section8wrapper{
+    min-height: 180px;
+}
+
+.section8img{
+    max-width: 282px;
+    width: 100%;
+    height: 141px;
+    border-radius: 16px;
+}
+.section8Btn{
+    max-width: 282px;
+    width: 100%;
+    margin-top: 10px ;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+.section8ContactWrapper{
+    max-width: 1040px;
+    width: 100%;
+}
+
+}
+
+@media (max-width: 1080px) {
+.section8Conatiner{
+ padding: 80px 60px;
+}
+
+ .section8PortfolioContainer{
+    max-width: 960px;
+    width: 100%;
+    margin-top: 30px;
+ }
+
+.section8PortfolioWrapper{
+    max-width: 304px;
+    width: 100%;
+    height: auto;
+}
+
+.section8wrapper{
+    min-height: 204px;
+}
+
+.section8img{
+    max-width: 256px;
+    width: 100%;
+    height: 128px;
+    border-radius: 16px;
+}
+.section8Btn{
+    max-width: 256px;
+    width: 100%;
+    margin-top: 10px ;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+.section8ContactWrapper{
+    max-width: 960px;
+    width: 100%;
+}
+
+}
+
+@media (max-width: 800px) {
+.section8Conatiner{
+ padding: 48px 16px;
+}
+
+.section8PortfolioContainer{
+    flex-direction: column;
+    max-width: 704px;
+    width: 100%;
+    margin-top: 30px;
+ }
+ .section8PortfolioWrapper{
+    max-width: 704px;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
+
+.section8wrapper{
+   height: auto;
+}
+
+.section8img{
+    max-width: 656px;
+    width: 100%;
+    height: 328px;
+    border-radius: 16px;
+}
+.section8Btn{
+    max-width: 654px;
+    width: 100%;
+    margin-top: 10px ;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+.section8ContactWrapper{
+    max-width: 704px;
+    width: 100%;
+}
+}
+
+
+@media (max-width: 360px) {
+ .section8Conatiner{
+    padding: 48px 0px;
+ }
+
+ .section8PortfolioContainer{
+    flex-direction: column;
+    max-width: 328px;
+    width: 100%;
+    margin-top: 30px;
+ }
+.section8PortfolioWrapper{
+    max-width: 328px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.section8Description{
+    font-size: 16px;
+}
+.section8wrapper{
+   height: auto;
+}
+
+.section8img{
+    max-width: 280px;
+    width: 100%;
+    height: 140px;
+    border-radius: 16px;
+}
+
+.section8Btn{
+    max-width: 280px;
+    width: 100%;
+    margin-top: 10px ;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+.section8ContactWrapper{
+    flex-direction: column;
+    width: 328px;
+    padding: 20px;
+}
+.section8QuerryDescription{
+    margin-top: 10px;
+}
+.section8CallBtn{
+    width: 288px;
+    margin-top: 20px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    justify-content: center;
+}
+}

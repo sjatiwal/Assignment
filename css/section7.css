@@ -1,0 +1,144 @@
+
+.section7Container{
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: #E1E3E8;
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+
+.section7CommentContainer{
+    display: flex;
+    flex-direction: row;
+    gap:32px;
+    overflow: scroll;
+}
+
+.section7CommentConainer{
+    width: 420px;
+    border-radius:16px;
+    border-width: 1.5px;
+    border-style: solid;
+    border-color: #E1E3E8;
+    justify-content: space-between;
+    opacity: 1;
+    padding: 32px;
+    box-shadow: 0px 2px 4px 0px #1B1C1D0A;
+    background-color: #F7F8F9;
+    margin-top: 50px;
+    flex-shrink: 0;
+}
+
+.section7CommentImg{
+    width: 31px;
+    height: 24px;
+}
+
+.section7Text{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    color: #0D0D0D;
+}
+
+.section7CommentDescription{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #535A61CC;
+}
+
+.section7UserInfoMainContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.section7ProfileImg{
+    height: 48px;
+    width: 48px;
+}
+
+.section7UserInfoContainer{
+   margin-left: 10px;
+}
+.section7UserName{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    color: #0D0D0D;
+    margin: 0;
+}
+
+.section7UserProfession{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    color: #535A61CC;
+    margin: 0;
+}
+}
+@media (max-width: 1200px) {
+.section7Container{
+padding: 80px 0px;
+}
+
+}
+
+
+@media (max-width: 1080px) {
+.section7Container{
+padding: 80px 0px;
+}
+}
+
+
+@media (max-width: 800px) {
+
+.section7Container{
+padding: 80px 0px;
+}
+
+.section7CommentConainer{
+    width: 420px;
+    padding: 32px;
+}
+}
+
+@media (max-width: 360px) {
+
+.section7Container{
+padding: 48px 0;
+}
+
+.section7CommentContainer{
+    gap:16px
+}
+
+.section7CommentConainer{
+    width: 280px;
+    height: 407px;
+    border-radius:24px;
+    padding: 20px;
+}
+
+.section7Text{
+    margin: 20px 0;
+}
+
+.section7CommentDescription{
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.section7UserInfoMainContainer{
+    margin-top: 20px;
+}
+
+}

@@ -1,0 +1,85 @@
+* {
+  font-family: 'Urbanist', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Urbanist', sans-serif;
+}
+
+.container {
+  margin: 0 auto;
+  background-image: url("../assets//section1Bgimage.png");
+  max-width: 1600px;
+  width: 100%;
+}
+
+.blueButton{
+  background-color: #2B3990;
+  align-content: center;
+  color: white;
+  text-align: center;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.commanHeading{
+    width: 800px;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    text-align: center;
+    margin: 0;
+    color: #0D0D0D;
+    justify-self: center
+}
+
+.commanDescription{
+    font-family: "Inter";
+    width: 800px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin: 0;
+    margin-top: 10px;
+    color: #4D545CCC;
+    justify-self: center
+}
+
+
+@media (max-width: 800px) {
+  .commanHeading{
+    max-width: 704px;
+    width: 100%;
+}
+.commanDescription{
+    max-width: 704px;
+    width: 100%;
+}
+}
+
+@media (max-width: 360px) {
+.commanHeading{
+    font-size: 36px;
+    max-width: 328px;
+    width: 100%;
+}
+.commanDescription{
+    font-size: 16px;
+    max-width: 328px;
+    width: 100%;
+}
+
+}
+
+

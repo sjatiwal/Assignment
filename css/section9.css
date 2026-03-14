@@ -1,0 +1,133 @@
+
+.section9Conatiner{
+    padding: 100px;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: #E1E3E8;
+}
+
+.section9DownloadContainer{
+    background-color: white;
+    max-width: 1240px;
+    width: 100%;
+    border-radius: 10px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #CFD1D4;
+    opacity: 1;
+    padding: 20px;
+    gap: 16px;
+    margin-top: 50px;
+}
+
+.section9DownloadItemWrapper{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.section9DownloadWrapper{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 144px;
+}
+
+.section9Text{
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.6%;
+    color: #0D0D0D;
+    margin:0;
+}
+
+.section9DownloadText{
+    font-family: "Inter";
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.6%;
+    color: #2B3990;
+    margin: 0;;
+}
+
+.section9DownloadImg{
+    height: 16px;
+    width: 16px;
+}
+
+
+@media (max-width: 1200px) {
+.section9Conatiner{
+    padding: 80px;
+
+}
+.section9DownloadContainer{
+    max-width: 1040px;
+    width: 100%;
+    margin-top: 30px;
+}
+}
+
+@media (max-width: 1080px) {
+.section9Conatiner{
+    padding: 80px 60px;
+
+}
+.section9DownloadContainer{
+    max-width: 960px;
+    width: 100%;
+    margin-top: 30px;
+}
+}
+
+@media (max-width: 800px) {
+.section9Conatiner{
+    padding: 80px 48px;
+
+}
+.section9DownloadContainer{
+    max-width: 704px;
+    width: 100%;
+    margin-top: 30px;
+}
+}
+
+
+@media (max-width: 360px) {
+.section9Conatiner{
+    padding: 48px 16px;
+
+}
+
+.section9DownloadContainer{
+    width: 328px;
+    height: 332px;
+}
+
+.section9DownloadItemWrapper{
+  flex-direction: column;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-color: #E1E3E8;
+  padding-bottom: 10px;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+
+.section9DownloadItemWrapper:last-child{
+  border-bottom: none;
+}
+
+
+.section9DownloadWrapper{
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+}
